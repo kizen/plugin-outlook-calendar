@@ -1,6 +1,6 @@
 {
   "name": "Microsoft Outlook Calendar",
-  "version": "2.0.4",
+  "version": "2.0.5",
   "api_name": "outlook_calendar",
   "description": "Create events in Microsoft Outlook Calendar for Date and Date Time fields.",
   "categories": ["scheduling_calendars"],
